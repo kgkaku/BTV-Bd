@@ -1,0 +1,68 @@
+{
+  "playlist_info": {
+    "name": "BTV Live Channels Playlist",
+    "credit": "@kgkaku",
+    "generated_on": "26-08-2026 at 08:13:52 PM",
+    "total_channels": 4,
+    "active_channels": 4,
+    "inactive_channels": 0
+  },
+  "channels": [
+    {
+      "identifier": "355ba051-9a60-48aa-adcf-5a6c64da8c5c",
+      "id": 1,
+      "name": "বিটিভি",
+      "slug": "BTV",
+      "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png",
+      "banner": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_banner/1677040441406_BTVslider.png",
+      "description": "বাংলাদেশ টেলিভিশন",
+      "base_url": "https://live.btvlive.gov.bd/live/bceb374f-e7d9-4ddd-913b-3d4989b0577e/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8",
+      "count_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8",
+      "created_at": "2022-09-28T15:24:32.000Z",
+      "updated_at": "2026-08-17T00:37:26.000Z",
+      "country_restrict_img": "https://d38ll44lbmt52p.cloudfront.net/cms/error_image/Banner-1.png"
+    },
+    {
+      "identifier": "d96eb7f4-83c2-4472-9597-3568390a8ebf",
+      "id": 2,
+      "name": "বিটিভি নিউজ",
+      "slug": "BTV News",
+      "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg",
+      "banner": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_banner/1735648543850_Banner.jpg",
+      "description": "বাংলাদেশ টেলিভিশন",
+      "base_url": "https://live.btvlive.gov.bd/live/bceb374f-e7d9-4ddd-913b-3d4989b0577e/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8",
+      "count_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8",
+      "created_at": "2022-09-28T15:26:11.000Z",
+      "updated_at": "2026-08-17T07:07:35.000Z",
+      "country_restrict_img": "https://d38ll44lbmt52p.cloudfront.net/cms/error_image/Banner-1.png"
+    },
+    {
+      "identifier": "a707f2dc-9704-413a-a67c-17c64a77c350",
+      "id": 3,
+      "name": "বিটিভি চট্টগ্রাম",
+      "slug": "BTV Chattogram",
+      "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193167149_3.png",
+      "banner": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_banner/1676439535761_21.png",
+      "description": "বাংলাদেশ টেলিভিশন",
+      "base_url": "https://live.btvlive.gov.bd/live/bceb374f-e7d9-4ddd-913b-3d4989b0577e/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8",
+      "count_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8",
+      "created_at": "2022-09-28T15:26:40.000Z",
+      "updated_at": "2026-08-17T07:09:08.000Z",
+      "country_restrict_img": "https://d38ll44lbmt52p.cloudfront.net/cms/error_image/Banner-1.png"
+    },
+    {
+      "identifier": "9ee3b4f9-fd0a-47c5-a135-2575c5691613",
+      "id": 4,
+      "name": "সংসদ টেলিভিশন",
+      "slug": "Sangsad Television",
+      "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193184888_2.png",
+      "banner": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_banner/1676439548785_19.png",
+      "description": "বাংলাদেশ টেলিভিশন",
+      "base_url": "https://live.btvlive.gov.bd/live/bceb374f-e7d9-4ddd-913b-3d4989b0577e/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8",
+      "count_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8",
+      "created_at": "2022-09-28T15:27:15.000Z",
+      "updated_at": "2026-08-17T07:09:59.000Z",
+      "country_restrict_img": "https://d38ll44lbmt52p.cloudfront.net/cms/error_image/Banner-1.png"
+    }
+  ]
+}
