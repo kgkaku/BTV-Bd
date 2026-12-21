@@ -2,7 +2,7 @@
   "playlist_info": {
     "name": "BTV Live",
     "credit": "@kgkaku",
-    "generated_on": "21-12-2026 at 01:24:45 PM",
+    "generated_on": "21-12-2026 at 08:30:28 PM",
     "build_id": "CHWoBy6w_hJMa55vKJG84",
     "total_channels": 4,
     "active_channels": 4
@@ -20,7 +20,7 @@
       "slug": "BTV",
       "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png",
       "description": "বাংলাদেশ টেলিভিশন",
-      "stream_url": "https://streams.btvlive.gov.bd/live/378e7cbc-5dad-425f-9a9d-1fd798da8501/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8",
+      "stream_url": "https://streams.btvlive.gov.bd/live/3614579e-b10e-42fc-b9e0-ce0fb270b181/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8",
       "alternative_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8"
     },
     {
@@ -30,7 +30,7 @@
       "slug": "BTV News",
       "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg",
       "description": "বাংলাদেশ টেলিভিশন",
-      "stream_url": "https://streams.btvlive.gov.bd/live/378e7cbc-5dad-425f-9a9d-1fd798da8501/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8",
+      "stream_url": "https://streams.btvlive.gov.bd/live/3614579e-b10e-42fc-b9e0-ce0fb270b181/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8",
       "alternative_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8"
     },
     {
@@ -40,7 +40,7 @@
       "slug": "BTV Chattogram",
       "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193167149_3.png",
       "description": "বাংলাদেশ টেলিভিশন",
-      "stream_url": "https://streams.btvlive.gov.bd/live/378e7cbc-5dad-425f-9a9d-1fd798da8501/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8",
+      "stream_url": "https://streams.btvlive.gov.bd/live/3614579e-b10e-42fc-b9e0-ce0fb270b181/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8",
       "alternative_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8"
     },
     {
@@ -50,7 +50,7 @@
       "slug": "Sangsad Television",
       "logo": "https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193184888_2.png",
       "description": "বাংলাদেশ টেলিভিশন",
-      "stream_url": "https://streams.btvlive.gov.bd/live/378e7cbc-5dad-425f-9a9d-1fd798da8501/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8",
+      "stream_url": "https://streams.btvlive.gov.bd/live/3614579e-b10e-42fc-b9e0-ce0fb270b181/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8",
       "alternative_url": "http://209.58.168.113:1935/live/BTV/playlist.m3u8"
     }
   ]
