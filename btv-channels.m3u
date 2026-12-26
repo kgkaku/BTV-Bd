@@ -1,29 +1,29 @@
 #EXTM3U
 # BTV Live Channels Playlist
 # Credit @kgkaku
-# Generated on: 25-12-2026 at 10:15:38 PM
+# Generated on: 26-12-2026 at 03:38:33 AM
 # Total Channels: 4 | Active: 4
 
 #EXTINF:-1 tvg-id="355ba051-9a60-48aa-adcf-5a6c64da8c5c" tvg-name="BTV" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png",বিটিভি
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; kgkaku/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://streams.btvlive.gov.bd/live/1ff37d89-7ebb-44a4-8b53-35f86a4c1e94/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8
+https://streams.btvlive.gov.bd/live/3deacc34-c4b7-40c7-9794-60e6467e7d9f/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8
 
 #EXTINF:-1 tvg-id="d96eb7f4-83c2-4472-9597-3568390a8ebf" tvg-name="BTV News" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg",বিটিভি নিউজ
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; kgkaku/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://streams.btvlive.gov.bd/live/1ff37d89-7ebb-44a4-8b53-35f86a4c1e94/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8
+https://streams.btvlive.gov.bd/live/3deacc34-c4b7-40c7-9794-60e6467e7d9f/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8
 
 #EXTINF:-1 tvg-id="a707f2dc-9704-413a-a67c-17c64a77c350" tvg-name="BTV Chattogram" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193167149_3.png",বিটিভি চট্টগ্রাম
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; kgkaku/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://streams.btvlive.gov.bd/live/1ff37d89-7ebb-44a4-8b53-35f86a4c1e94/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8
+https://streams.btvlive.gov.bd/live/3deacc34-c4b7-40c7-9794-60e6467e7d9f/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8
 
 #EXTINF:-1 tvg-id="9ee3b4f9-fd0a-47c5-a135-2575c5691613" tvg-name="Sangsad Television" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193184888_2.png",সংসদ টেলিভিশন
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; kgkaku/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://streams.btvlive.gov.bd/live/1ff37d89-7ebb-44a4-8b53-35f86a4c1e94/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8
+https://streams.btvlive.gov.bd/live/3deacc34-c4b7-40c7-9794-60e6467e7d9f/BD/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8
